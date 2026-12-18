@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#10131A"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ibis Voice Coach"
+            android:textColor="#FFFFFF"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Video theke step shikhe voice/typing command-e ibisPaint X-e kaj kore"
+            android:textColor="#9AA4B2"
+            android:textSize="14sp" />
+
+        <EditText
+            android:id="@+id/apiKeyInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="#1C2230"
+            android:hint="Gemini API Key (AI Studio)"
+            android:inputType="textPassword"
+            android:padding="14dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#6B7689" />
+
+        <Button
+            android:id="@+id/saveKeyBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="1. Save API Key" />
+
+        <Button
+            android:id="@+id/overlayPermBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="2. Allow Overlay Permission" />
+
+        <Button
+            android:id="@+id/accessibilityPermBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="3. Enable Accessibility (ibisPaint X)" />
+
+        <Button
+            android:id="@+id/batteryBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="3b. Huawei: Allow Background (Battery fix)" />
+
+        <Button
+            android:id="@+id/pickVideoBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:backgroundTint="#2563EB"
+            android:text="4. Select Tutorial Video &amp; Learn Steps" />
+
+        <Button
+            android:id="@+id/loadPresetBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#8B5CF6"
+            android:text="Load 3D Puffy Flower Preset (41 Steps)" />
+
+        <TextView
+            android:id="@+id/statusText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:background="#171C27"
+            android:padding="12dp"
+            android:text="Status: Ready"
+            android:textColor="#D1D9E6"
+            android:textSize="13sp" />
+
+        <Button
+            android:id="@+id/launchOverlayBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#10B981"
+            android:text="5. Launch Floating Assistant &amp; Open ibisPaint X" />
+
+    </LinearLayout>
+</ScrollView>

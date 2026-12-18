@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Ibis Voice Coach</string>
+    <string name="accessibility_service_description">
+        Allows Ibis Voice Coach to draw strokes, tap tools, and replay tutorial steps inside ibisPaint X based on your voice or typed commands.
+    </string>
+</resources>
